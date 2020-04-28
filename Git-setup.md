@@ -5,5 +5,5 @@ echo "# workflow-github-actions" >> README.md
 * git init
 * git add README.md
 * git commit -m "first commit"
-* git remote add origin https://github.com/kasdihacene/workflow-github-actions.git
+* git remote add origin https://github.com/kasdihacene/<REPO>.git
 * git push -u origin master
